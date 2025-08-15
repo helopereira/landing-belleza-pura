@@ -1,9 +1,5 @@
 # 🌸 Bellezza Pura — Landing Page
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-pink)
-![React](https://img.shields.io/badge/React-18.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-
 Landing page elegante e responsiva para a marca fictícia de maquiagens **Bellezza Pura**, desenvolvida em **React**.  
 O projeto transmite sofisticação através de um design moderno, animações sutis e cores inspiradas no universo da beleza.
 
