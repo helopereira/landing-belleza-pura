@@ -23,7 +23,7 @@ O projeto transmite sofisticação através de um design moderno, animações su
 
 ```bash
 # 1. Clone este repositório
-git clone https://github.com/seu-usuario/bellezza-pura-landing.git
+git clone https://github.com/helopereira/landing-belleza-pura.git
 
 # 2. Acesse a pasta do projeto
 cd bellezza-pura-landing
