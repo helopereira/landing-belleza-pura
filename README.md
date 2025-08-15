@@ -26,7 +26,7 @@ O projeto transmite sofisticação através de um design moderno, animações su
 git clone https://github.com/helopereira/landing-belleza-pura.git
 
 # 2. Acesse a pasta do projeto
-cd bellezza-pura-landing
+cd landing-belleza-pura
 
 # 3. Instale as dependências
 npm install
